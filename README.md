@@ -71,3 +71,7 @@ project.yml                 XcodeGen spec
 - Baker is not sandboxed because it launches the `tart` binary.
 - VMs started by Baker keep running if Baker quits; Baker picks their state back up from `tart list` on relaunch.
 - VM state is polled with `tart list`; resources are read from each VM's `config.json` (avoids `tart get`, which bumps the last-accessed time).
+
+## License
+
+Released under the [MIT License](LICENSE). Use is also subject to the Omnissa Flings License Agreement.
