@@ -26,6 +26,18 @@ xcodebuild -project Baker.xcodeproj -scheme Baker -configuration Release -derive
 open build/Build/Products/Release/Baker.app
 ```
 
+## Release build (signed and notarised)
+
+`scripts/build-app.sh` builds Baker.app in Release, signs it with a Developer ID Application identity and the hardened runtime, notarises it and staples the ticket. It writes `build/Baker-<version>.zip`.
+
+```sh
+SIGN_ID="Developer ID Application: Your Name (TEAMID)" \
+NOTARY_PROFILE=your-notarytool-profile \
+scripts/build-app.sh
+```
+
+Without `SIGN_ID` it makes an ad hoc signed build for local testing only. Create the notary profile once with `xcrun notarytool store-credentials`. Run it in a Terminal on the Mac itself, as signing needs the login keychain.
+
 ## Features
 
 | Area | What Baker does | tart command |
