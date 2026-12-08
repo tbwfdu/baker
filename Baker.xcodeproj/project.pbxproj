@@ -13,6 +13,7 @@
 		4CE115C6CDF4AD9201182C1F /* ActivityDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12A846E8E960B4A982FC6B0 /* ActivityDetailView.swift */; };
 		526F402E44C4C3C84894346E /* CreateVMSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E5A64A199D867AE62C2319 /* CreateVMSheet.swift */; };
 		61FED0FA1EDAE5D73E36222D /* RunSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2819DDC69FD4271310D0032B /* RunSession.swift */; };
+		6262AB4F4E08EA55CED32268 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C13677C2DE2A81E4AF81EEF0 /* Assets.xcassets */; };
 		68BB45DA14AA4F8AD52B779A /* TartCLI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414D26D1E5B93DCD8E4A33A2 /* TartCLI.swift */; };
 		6BBBF7D92C164A543AC9AC65 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 730DE0C68C5D0FA8F036AEED /* SidebarView.swift */; };
 		7FBD883C4EA44A8DE97DD423 /* BakerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223E6B854EC2DA3C3E7389F1 /* BakerApp.swift */; };
@@ -42,6 +43,7 @@
 		730DE0C68C5D0FA8F036AEED /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
 		8910B561982FBF76EF27D5F5 /* VMDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VMDetailView.swift; sourceTree = "<group>"; };
 		AE35661C5B535FC4DA023B93 /* Baker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Baker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C13677C2DE2A81E4AF81EEF0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D12A846E8E960B4A982FC6B0 /* ActivityDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityDetailView.swift; sourceTree = "<group>"; };
 		EE1B15A6DDF06A7B56DB1642 /* ProcessHandle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessHandle.swift; sourceTree = "<group>"; };
 		F2BA0A8F3F0058D6A1C8C285 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
@@ -53,6 +55,7 @@
 		0FA4B611F1C706614019B572 /* Baker */ = {
 			isa = PBXGroup;
 			children = (
+				C13677C2DE2A81E4AF81EEF0 /* Assets.xcassets */,
 				223E6B854EC2DA3C3E7389F1 /* BakerApp.swift */,
 				77171FC83A6B92FEADA6F91D /* Models */,
 				A0B89593964D6E380AB5C040 /* Services */,
@@ -123,6 +126,7 @@
 			buildConfigurationList = 09C19DEE5D65A6CFAE1427B6 /* Build configuration list for PBXNativeTarget "Baker" */;
 			buildPhases = (
 				F735CDEC58A668DD474CAE47 /* Sources */,
+				DE4872F9E14F921B4E46CED1 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -142,7 +146,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					0BB8394047C6AF22AF31547E = {
 						ProvisioningStyle = Automatic;
@@ -167,6 +171,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DE4872F9E14F921B4E46CED1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6262AB4F4E08EA55CED32268 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		F735CDEC58A668DD474CAE47 /* Sources */ = {
@@ -271,7 +286,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = local.baker.Baker;
 				PRODUCT_NAME = Baker;
 				SDKROOT = macosx;
@@ -362,7 +377,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 0.1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = local.baker.Baker;
 				PRODUCT_NAME = Baker;
 				SDKROOT = macosx;
