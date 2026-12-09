@@ -4,6 +4,15 @@ A native macOS 26 app for creating, managing and running [Tart](https://tart.run
 
 Baker is a front end for the `tart` CLI: every action maps to a tart command, so VMs created in Baker work with `tart` in the terminal and vice versa. Registries (pull/push/login) are intentionally out of scope; Baker builds VMs locally from IPSW restore images and Linux ISOs.
 
+## Screenshots
+
+![Baker main window with Tart found](docs/images/main-window.png)
+
+| | |
+|---|---|
+| ![New Virtual Machine sheet](docs/images/new-vm-sheet.png) | ![Baker Settings](docs/images/settings.png) |
+| Create a macOS VM from an IPSW restore image | Settings: the Tart command line tool is found automatically |
+
 ## Requirements
 
 - macOS 26 or later on Apple silicon
